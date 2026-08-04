@@ -1,2 +1,2 @@
 # Machine Learning Project
-The Machine Learning Project for Finding Insights oToranto Island Fairy
+The Machine Learning Project for Finding Insights of Toronto Island Fairy
