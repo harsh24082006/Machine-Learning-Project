@@ -65,7 +65,6 @@ def load_data(filepath):
 st.title("Ferry Capacity & Operational Efficiency Analytics")
 
 
-# Make sure this matches your exact filename
 df = load_data('Toronto Island Ferry Tickets.csv')
 
 
